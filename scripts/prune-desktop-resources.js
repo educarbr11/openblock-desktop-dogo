@@ -12,7 +12,7 @@ const optionalArduinoTools = new Set([
     'dfu-util',
     'openocd'
 ]);
-const allowedExternalExtensions = new Set(['displayLcd', 'ledMatrix']);
+const allowedExternalExtensions = new Set(['displayLcd', 'ledMatrix', 'fingerprint']);
 const allowedArduinoFirmwares = new Set(['arduinoUno.hex']);
 const allowedMicrobitFirmwares = new Set([
     'dogoblock-microbit-realtime-v2.hex',
