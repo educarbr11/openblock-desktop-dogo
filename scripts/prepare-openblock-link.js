@@ -73,4 +73,13 @@ if (!serialportSource.includes("case 'microbit': {\n            let toolsLease =
     );
 }
 
+const linkSource = fs.readFileSync(path.join(installedLink, 'src', 'index.js'), 'utf8');
+if (!linkSource.includes("'/openblock/lan'") ||
+    !fs.existsSync(path.join(installedLink, 'src', 'lan', 'hub.js')) ||
+    !fs.existsSync(path.join(installedLink, 'src', 'session', 'lan.js'))) {
+    throw new Error(
+        'Desktop openblock-link does not support LAN. Set OPENBLOCK_LINK_PATH to the current repository.'
+    );
+}
+
 console.log('Desktop openblock-link runtime is ready.');
